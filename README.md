@@ -2,6 +2,13 @@
 
 ImAngleChanger is a React Native (Expo) app that lets users upload a photo, choose a camera angle (Front, Side, Top, or 45-degree), and send it to an AI endpoint for transformation.
 
+## What makes this version usable
+
+- You can set/change the AI endpoint URL directly in the app UI (no code edit required).
+- The app clearly shows both **Original image** and **AI result** sections.
+- It shows loading/error feedback so failed requests are understandable.
+- The transform button is disabled until both an image and endpoint are present.
+
 ## Features
 
 - Upload a photo from the media library.
@@ -20,13 +27,12 @@ ImAngleChanger is a React Native (Expo) app that lets users upload a photo, choo
    npm run start
    ```
 
-## AI Endpoint
+## AI Endpoint Contract
 
-Update the endpoint URL in `App.js`:
+The app POSTs `multipart/form-data` with:
 
-```js
-const AI_ENDPOINT = 'https://your-ai-service.example.com/transform-angle';
-```
+- `image`: file
+- `angle`: one of `front`, `side`, `top`, `45-degree`
 
 Expected JSON response format:
 
