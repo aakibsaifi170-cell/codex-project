@@ -1,0 +1,16 @@
+{
+  "name": "image-extractor-backend",
+  "version": "1.0.0",
+  "description": "Express backend for extracting and converting category product images",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "puppeteer": "^24.1.1",
+    "sharp": "^0.33.5"
+  }
+}
